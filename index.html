@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Public API Playground</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌐 Public API Playground</h1>
+
+<p class="subtitle">Interact with real-time data from free public APIs</p>
+<div class="container">
+
+  <!-- Dog -->
+  <div class="card">
+    <h2>🐶 Dog Finder</h2>
+    <button onclick="getDog()">Get Dog</button>
+    <p id="dogStatus"></p>
+    <img id="dogImg">
+    <p id="breed"></p>
+    <button onclick="copyURL()">Copy URL</button>
+  </div>
+
+  <!-- Joke -->
+  <div class="card">
+    <h2>😂 Joke Generator</h2>
+    <button onclick="getJoke()">Get Joke</button>
+    <p id="jokeStatus"></p>
+    <p id="setup"></p>
+    <p id="punchline"></p>
+  </div>
+
+  <!-- User -->
+  <div class="card">
+    <h2>👤 Random User</h2>
+    <button onclick="getUser()">Get User</button>
+    <p id="userStatus"></p>
+    <img id="userImg">
+    <p id="name"></p>
+    <p id="email"></p>
+    <p id="country"></p>
+  </div>
+
+  <!-- Posts -->
+  <div class="card">
+    <h2>📝 Posts</h2>
+    <button onclick="getPosts()">Get Posts</button>
+    <p id="postStatus"></p>
+    <ul id="posts"></ul>
+  </div>
+
+  <!-- 🌤 Weather -->
+<div class="card">
+  <h2>🌤 Weather</h2>
+  <input type="text" id="cityInput" placeholder="Enter city">
+  <button onclick="getWeather()">Get Weather</button>
+  <p id="weatherStatus"></p>
+  <p id="temp"></p>
+  <p id="desc"></p>
+</div>
+
+<!-- 🐱 Cat Image -->
+<div class="card">
+  <h2>🐱 Cat Generator</h2>
+  <button onclick="getCat()">Get Cat</button>
+  <p id="catStatus"></p>
+  <img id="catImg">
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
